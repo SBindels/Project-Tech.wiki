@@ -20,19 +20,21 @@ Happn
 
 ## Wat willen gebruikers doen binnen de applicatie?
 * Gebruikersprofiel maken met persoonlijke informatie.
-* Foto’s en of video’s toevoegen.
-* Bio schrijven.
 * Met andere mensen kunnen matchen. 
 * Op zoek naar een partner.
+* Opzoek naar een serieuze relatie.
 * Man op zoek naar Man.
 * Man op zoek naar vrouw.
 * Vrouw op zoek naar vrouw.
 * Vrouw op zoek naar man.
 
 ## Acties die gebruikers doen binnen dating websites
+* Foto’s en of video’s toevoegen.
+* Bio schrijven.
 * Kunnen swipen.
 * Kunnen matchen.
 * Kunnen blokkeren / match opheffen.
+* Rapporteren. 
 * Berichten sturen.
 * Matches zoeken.
 
