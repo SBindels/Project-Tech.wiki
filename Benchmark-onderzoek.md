@@ -14,10 +14,9 @@ Bumble
 * Premium functies zoals Boost en Spotlight (tegen betaling)
 
 Happn
-
-
-Inner Circle
-
+* Locatie moet aan staan om andere mensen tegen te komen.
+* Profielen bekijken op basis van wie je bent tegengekomen (binnen een straal van 250m).
+* Gratis maar je kan Premium "Credits" kopen.
 
 ## Wat willen gebruikers doen binnen de applicatie?
 * Gebruikersprofiel maken met persoonlijke informatie.
@@ -38,4 +37,10 @@ Inner Circle
 * Matches zoeken.
 
 # Voorbeelden van Dating applicaties
+![](https://github.com/SBindels/Project-Tech/blob/master/Benchmark%20img/PNG-afbeelding%20kopi%C3%ABren%2010.png)
 
+![](https://github.com/SBindels/Project-Tech/blob/master/Benchmark%20img/PNG-afbeelding%20kopi%C3%ABren%203.png)
+
+![](https://github.com/SBindels/Project-Tech/blob/master/Benchmark%20img/PNG-afbeelding%20kopi%C3%ABren%2011.png)
+
+![](https://github.com/SBindels/Project-Tech/blob/master/Benchmark%20img/PNG-afbeelding%20kopi%C3%ABren%201.png)
