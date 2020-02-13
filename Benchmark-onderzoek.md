@@ -1,13 +1,23 @@
-Welcome to the Project-Tech wiki!
-
 # Benchmark onderzoek Dating websites/applicaties
 
 ## Dating Applicaties:
-* Tinder
-* Bumble
-* Happn
-* Inner Circle
-* Lexa
+Tinder
+* Snel en makkelijk opgezet.
+* Minder personalisatie (Over mij, Functie, Bedrijf, School).
+* Match feed (Activiteiten van al je matches).
+* Tinder Plus voor meer functies (tegen betaling)
+
+Bumble
+* Profiel kan je veel personaliseren door o.a vragen.
+* Speciale aan Bumble is dat de vrouw alleen het gesprek kan beginnen.
+* Extra zoekfilters (Filters aan wat je potentiële date matches aan moeten voldoen. 
+* Premium functies zoals Boost en Spotlight (tegen betaling)
+
+Happn
+
+
+Inner Circle
+
 
 ## Wat willen gebruikers doen binnen de applicatie?
 * Gebruikersprofiel maken met persoonlijke informatie.
@@ -26,4 +36,6 @@ Welcome to the Project-Tech wiki!
 * Kunnen blokkeren / match opheffen.
 * Berichten sturen.
 * Matches zoeken.
+
+# Voorbeelden van Dating applicaties
 
