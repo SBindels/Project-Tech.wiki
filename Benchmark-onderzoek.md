@@ -48,3 +48,4 @@ Happn
 ![](https://github.com/SBindels/Project-Tech/blob/master/Benchmark%20img/PNG-afbeelding%20kopi%C3%ABren%201.png)
 
 # Styleguide
+![](https://github.com/SBindels/Project-Tech/blob/master/Benchmark%20img/Untitled-1.jpg)
