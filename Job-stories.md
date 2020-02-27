@@ -12,5 +12,5 @@
 ## 1 Matchen
 Wanneer ik iemand zie die dezelfde interesses heeft als ik wil ik deze persoon "liken" zodat ik later een gesprek met deze persoon kan voeren. 
 ## 2 Registreren
-Wanneer ik nog dat zoek wil ik mezelf registreren zodat ik binnen de app de juiste persoon kan vinden voor mij.
+Wanneer ik nog een date zoek wil ik mezelf registreren zodat ik binnen de app de juiste persoon kan vinden voor mij.
 
