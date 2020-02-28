@@ -4,7 +4,7 @@
 * Zelfde interesse
 * Uiterlijk 
 
-## Profiel aanmaken (registeren)
+## Profiel aanmaken (registeren) en inloggen
 * Registratie formulier maken
 * Accountgegevens , Naam , Leeftijd , Bio , Muzieksmaak
 
